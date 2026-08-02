@@ -1,0 +1,82 @@
+h1{
+	color:red;
+}
+root{
+	--base-color: ghostwhite;
+    --base-variant: white;
+    --text-color: black;
+    --secondary-text: gray;
+    --primary-color: mediumpurple; /* Le violet clair */
+    --accent-color: deeppink;;
+}
+body.darkmode 
+{
+	--base-color: black;           /* Fond de page */
+    --base-variant: #1a1a1a;       /* Gris très sombre (Sublime le colorera en gris) */
+    --text-color: whitesmoke;      /* Texte blanc doux */
+    --secondary-text: lightgray;   /* Texte moins important */
+    --primary-color: mediumorchid; /* Le violet/rose de tes boutons */
+    --accent-color: crimson;
+}
+body 
+{
+	background-color: var(--base-color);
+	color: var(--text-color);
+    transition: 0.3s;
+}
+#carte 
+{
+	font-size: 2rem;
+	width: 1000px;
+	margin: 0 auto;
+	
+	color:var(--text-color);
+	text-align:center;
+	align-content:center;
+	font-family: century Gothic
+}
+button {
+    background-color: var(--accent-color);
+    color: mediumpurple;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+ul 
+li {
+    display: flex;             /* Active le mode Flexbox */
+    justify-content: space-between; /* Pousse le texte à gauche et le bouton à droite */
+    align-items: center;       /* Aligne verticalement le texte et le bouton */
+    
+    background-color: #f9f9f9;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+    list-style: none;          /* Enlève les points de liste par défaut */
+}
+.header-controls {
+    display: flex;             /* Met les éléments côte à côte */
+    justify-content: space-between; /* Pousse le 1er à gauche et le 2e à droite */
+    align-items: center;       /* Les aligne parfaitement sur la même ligne horizontale */
+    margin-bottom: 20px;       /* Donne un peu d'air par rapport au titre H1 */
+}
+
+/* Optionnel : pour que le calendrier soit joli */
+.cal-link {
+    text-decoration: none;
+    font-size: 1.5rem;
+}
+footer{background-color: #333; /* Couleur sombre par défaut */
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px; /* Espace entre ta liste et le bas */
+    width: 100%;
+    border-top: 2px solid #555;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 5px 0; /* Petit espace entre les lignes de texte */
+}}
